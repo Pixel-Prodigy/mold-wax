@@ -1,36 +1,117 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## MoldMart (mold-shop)
 
-## Getting Started
+**MoldMart** is a production-grade **ecommerce storefront demo** for premium molds (wax, soap, resin, chocolate). It includes a filterable product catalog, product detail pages, wishlist, cart, and a fully validated demo checkout flow — built with modern Next.js App Router patterns.
 
-First, run the development server:
+### Live pages / routes
+
+- **Home**: `/`
+- **Products (catalog + filters + search)**: `/products`
+- **Product detail (PDP)**: `/products/[id]`
+- **Cart**: `/cart` (also available as a header cart sheet)
+- **Wishlist**: `/wishlist`
+- **Checkout (demo)**: `/checkout`
+
+### Features
+
+- **Catalog UX**: category filtering + query search (Amazon-style feel)
+- **Product details**: image gallery, specs, reviews, related products
+- **Cart**: quantity edits, remove/clear, totals (shipping + estimated tax)
+- **Wishlist**: save products and revisit later
+- **Checkout**: validated form (Zod + React Hook Form), order summary, “place order” demo action
+- **PWA-ready**: `public/manifest.json` + app icons for installability
+- **Theme support**: light/dark via `next-themes`
+- **UI system**: shadcn/ui components + Tailwind CSS v4 + Radix UI
+
+### Tech stack
+
+- **Framework**: Next.js (App Router)
+- **UI**: React, Tailwind CSS v4, shadcn/ui, Radix UI, lucide-react
+- **State**: Zustand (cart / wishlist / product filter state)
+- **Data fetching**: TanStack React Query (provider wired for scalable API integration)
+- **Forms & validation**: React Hook Form + Zod
+- **Animations**: Framer Motion
+
+## Getting started
+
+### Prerequisites
+
+- Node.js (recommended: latest LTS)
+- Package manager: `pnpm` (recommended), `npm`, or `yarn`
+
+### Install
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Run locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Then open `http://localhost:3000`.
 
-## Learn More
+### Build & run production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+pnpm build
+pnpm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## PWA (icons + manifest)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The app ships with a PWA manifest at `public/manifest.json`. Icons are expected at:
 
-## Deploy on Vercel
+- `public/icon-192.png`
+- `public/icon-512.png`
+- `public/icon-192-maskable.png`
+- `public/icon-512-maskable.png`
+- `public/apple-touch-icon.png`
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This repo includes an icon generation script:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+pnpm generate:icons
+```
+
+If you want notes on manual setup, see `PWA_ICONS_README.md`.
+
+## Project structure (high-level)
+
+```text
+src/
+  app/
+    page.tsx                # landing page
+    products/               # catalog + PDP route
+    cart/                   # cart page (client state)
+    checkout/               # checkout page (form validation)
+    wishlist/               # wishlist page (client state)
+  components/
+    layout/                 # header/footer/theme toggle
+    product/                # product cards, filters, PDP sections
+    cart/                   # cart sheet + cart UI
+    checkout/               # checkout UI
+    ui/                     # shadcn/ui components
+  lib/
+    data/                   # demo product + review data
+    store/                  # Zustand stores (cart/wishlist/filters)
+    schemas/                # Zod schemas (checkout)
+    utils/                  # money, filtering, search, pagination
+public/
+  manifest.json             # PWA manifest
+  images/                   # decorative assets (SVG molds, etc.)
+```
+
+## Notes
+
+- **Demo data**: products and reviews live in `src/lib/data/products.ts`.
+- **No real payments**: checkout places a mock order and clears the cart.
+
+## Contributing
+
+PRs are welcome. If you’re adding a feature, include a short description and screenshots or a GIF when relevant.
+
+## License
+
+No license file is included yet. If you plan to make this public/open-source, add a `LICENSE` (MIT is a common choice).
