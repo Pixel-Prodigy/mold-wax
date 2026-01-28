@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="bg" cx="30%" cy="25%" r="85%">
+      <stop offset="0" stop-color="#60a5fa" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0f172a" stop-opacity="0.06"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g transform="translate(120 110)">
+    <rect x="0" y="0" width="960" height="620" rx="48" fill="#ffffff" fill-opacity="0.65" stroke="#0f172a" stroke-opacity="0.12"/>
+    <g transform="translate(480 320)">
+      <circle r="230" fill="#0f172a" fill-opacity="0.06"/>
+      <g>
+        <circle r="170" fill="#60a5fa" fill-opacity="0.14" stroke="#0f172a" stroke-opacity="0.16" stroke-width="3"/>
+        <path d="M-170,0 C-80,-60 80,-60 170,0" fill="none" stroke="#0f172a" stroke-opacity="0.16" stroke-width="3"/>
+        <path d="M-140,70 C-60,20 60,20 140,70" fill="none" stroke="#0f172a" stroke-opacity="0.14" stroke-width="3"/>
+        <circle cx="-60" cy="-60" r="22" fill="#ffffff" fill-opacity="0.55"/>
+      </g>
+    </g>
+    <text x="66" y="570" font-family="ui-sans-serif, system-ui" font-size="34" fill="#0f172a" fill-opacity="0.72">Sphere Mold Set</text>
+    <text x="66" y="615" font-family="ui-sans-serif, system-ui" font-size="20" fill="#0f172a" fill-opacity="0.55">Placeholder product photo (SVG)</text>
+  </g>
+</svg>

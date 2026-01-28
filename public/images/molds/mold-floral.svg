@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <radialGradient id="rg" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0ea5e9" stop-opacity="0.10"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#rg)"/>
+  <g transform="translate(120 110)">
+    <rect x="0" y="0" width="960" height="620" rx="48" fill="#ffffff" fill-opacity="0.65" stroke="#0f172a" stroke-opacity="0.12"/>
+    <g transform="translate(480 330)">
+      <circle r="210" fill="#0f172a" fill-opacity="0.06"/>
+      <g fill="#22c55e" fill-opacity="0.18" stroke="#0f172a" stroke-opacity="0.16" stroke-width="3">
+        <path d="M0,-250 C65,-210 65,-140 0,-100 C-65,-140 -65,-210 0,-250Z"/>
+        <path d="M250,0 C210,65 140,65 100,0 C140,-65 210,-65 250,0Z"/>
+        <path d="M0,250 C-65,210 -65,140 0,100 C65,140 65,210 0,250Z"/>
+        <path d="M-250,0 C-210,-65 -140,-65 -100,0 C-140,65 -210,65 -250,0Z"/>
+        <path d="M176,-176 C206,-112 165,-55 105,-44 C94,-104 112,-156 176,-176Z"/>
+        <path d="M176,176 C112,156 94,104 105,44 C165,55 206,112 176,176Z"/>
+        <path d="M-176,176 C-206,112 -165,55 -105,44 C-94,104 -112,156 -176,176Z"/>
+        <path d="M-176,-176 C-112,-156 -94,-104 -105,-44 C-165,-55 -206,-112 -176,-176Z"/>
+      </g>
+      <circle r="72" fill="#0f172a" fill-opacity="0.10"/>
+      <circle r="34" fill="#ffffff" fill-opacity="0.45"/>
+    </g>
+    <text x="66" y="570" font-family="ui-sans-serif, system-ui" font-size="34" fill="#0f172a" fill-opacity="0.72">Floral Relief Mold</text>
+    <text x="66" y="615" font-family="ui-sans-serif, system-ui" font-size="20" fill="#0f172a" fill-opacity="0.55">Placeholder product photo (SVG)</text>
+  </g>
+</svg>
